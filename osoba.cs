@@ -4,7 +4,7 @@ namespace szkola
 {
     public class Osoba
     {
-       private string imie;
+       protected string imie;
         private int wiek;
         //imie i wiek to pola klasy
         //konstruktor

@@ -29,7 +29,7 @@ namespace szkola
 
         public override string ToString()
         {
-            return base.ToString() + " nr ucznia:" + nuUcznia;
+            return "imie:" + imie + "nr ucznia:" + nuUcznia;
         }
     }
 }

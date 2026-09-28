@@ -12,8 +12,10 @@ Osoba osoba2 = new Osoba("Nikyta", 80);
 Console.WriteLine(osoba2);//wywoluje sie metoda ToString()
 
 Console.WriteLine("liczba uczniow" + Uczen.liczbaUczniow);
+//odwolanie do pola statycznego liczba uczniow
+// nazwa_klasy.nazwa pola
 Uczen uczen1 = new Uczen();
-Console.WriteLine(uczen1);
+Console.WriteLine(uczen1);//wywoluje sie toString z klasy Uczen
 Console.WriteLine("liczba uczniow" + Uczen.liczbaUczniow);
 Uczen uczen2 = new Uczen();
 Console.WriteLine(uczen2);
