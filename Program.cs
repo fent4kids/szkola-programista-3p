@@ -23,3 +23,5 @@ Console.WriteLine("liczba uczniow" + Uczen.liczbaUczniow);
 Uczen uczen3 = new Uczen("Jaś",13);
 Console.WriteLine(uczen3);
 Console.WriteLine("liczba uczniow" + Uczen.liczbaUczniow);
+Nauczyciel nauczyciel = new Nauczyciel("Anna", 60, "wf");
+Console
