@@ -11,4 +11,13 @@ Osoba osoba2 = new Osoba("Nikyta", 80);
 //Console.WriteLine(osoba2.imie);
 Console.WriteLine(osoba2);//wywoluje sie metoda ToString()
 
-
+Console.WriteLine("liczba uczniow" + Uczen.liczbaUczniow);
+Uczen uczen1 = new Uczen();
+Console.WriteLine(uczen1);
+Console.WriteLine("liczba uczniow" + Uczen.liczbaUczniow);
+Uczen uczen2 = new Uczen();
+Console.WriteLine(uczen2);
+Console.WriteLine("liczba uczniow" + Uczen.liczbaUczniow);
+Uczen uczen3 = new Uczen("Jaś",13);
+Console.WriteLine(uczen3);
+Console.WriteLine("liczba uczniow" + Uczen.liczbaUczniow);
